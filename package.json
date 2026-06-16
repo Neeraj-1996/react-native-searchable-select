@@ -1,0 +1,30 @@
+{
+  "name": "react-native-searchable-select",
+  "version": "1.0.0",
+  "description": "Customizable searchable dropdown component for React Native",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "files": [
+    "lib",
+    "README.md"
+  ],
+  "keywords": [
+    "react-native",
+    "dropdown",
+    "searchable-dropdown",
+    "react-native-searchable-dropdown",
+    "picker",
+    "select",
+    "autocomplete"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.72.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.17",
+    "@types/react-native": "^0.72.8",
+    "typescript": "^5.9.3"
+  }
+}
